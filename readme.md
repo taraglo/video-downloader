@@ -2,8 +2,7 @@
 
 ### Introduction
 The python script in `main.py` downloads multiple videos concurrently from [hqporner.com](https://hqporner.com) and [eporner.com](https://www.eporner.com).
-The program is built using asyncio, aiohttp and selenium with Firefox webdriver. If you wish to change the browser, update configurations from `line 84` to `line 92` in `main.py`.
-If you change the webdriver variable name, make sure to change in other places throughout the code.
+The program is built using asyncio, aiohttp and selenium with Chrome webdriver.
 
 ### Usage
 1. Install python 3.12 or whichever version works.  
